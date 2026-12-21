@@ -55,7 +55,6 @@ I enjoy building AWS cloud solutions, automating infrastructure, and deploying s
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vscode,github,ubuntu,redhat,html,css" />
 </p>
----
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
