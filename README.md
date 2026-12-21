@@ -61,11 +61,16 @@ I enjoy building AWS cloud solutions, automating infrastructure, and deploying s
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aruldass2004&show_icons=true&theme=tokyonight)
+<h2 align="center">📊 GitHub Analytics</h2>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aruldass2004&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aruldass2004&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aruldass2004&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aruldass2004&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
 
 ### 🤝 Connect With Me
 
