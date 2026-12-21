@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Aruldass 👋
 
-<!--
-**Aruldass2004/Aruldass2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ☁️ Aspiring Cloud & DevOps Engineer
 
-Here are some ideas to get you started:
+Passionate about Cloud Computing, Infrastructure Automation, CI/CD Pipelines, and Containerization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building AWS cloud solutions, automating infrastructure, and deploying scalable applications.
+
+---
+
+### 🚀 Technical Skills
+
+**Cloud Computing**
+- AWS (EC2, S3, IAM, Lambda, VPC, RDS, CloudWatch, CloudTrail)
+
+**DevOps & Automation**
+- Docker | Kubernetes | Jenkins
+- Terraform | Ansible | Maven
+- Git | GitHub | CI/CD
+
+**Programming & Operating Systems**
+- Python | Bash Scripting
+- Linux | Ubuntu | Amazon Linux
+
+---
+
+### 🛠️ Featured Projects
+
+**1. AWS Resume Processing & Database Automation**
+- Automated resume processing using S3 and AWS Lambda.
+- Integrated Aurora PostgreSQL for structured data storage.
+
+**2. Student Registration API**
+- Developed a serverless registration API using API Gateway and AWS Lambda.
+- Implemented backend functionality using Python.
+
+**3. Docker Application Deployment**
+- Built and deployed containerized applications using Docker.
+- Practiced Docker image management and container deployment.
+
+**4. AWS Zero Trust Security Framework**
+- Explored IAM, GuardDuty, and Security Hub.
+- Implemented security monitoring and automated remediation concepts.
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aruldass2004&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aruldass2004&layout=compact&theme=tokyonight)
+
+---
+
+### 🤝 Connect With Me
+
+- LinkedIn: [Aruldass J](https://www.linkedin.com/in/aruldass-j-adj32/)
+- GitHub: [Aruldass2004](https://github.com/Aruldass2004)
+
+---
+
+⭐ *Building, Learning, Automating, and Deploying!*
