@@ -43,6 +43,18 @@ I enjoy building AWS cloud solutions, automating infrastructure, and deploying s
 - Implemented security monitoring and automated remediation concepts.
 
 ---
+### ☁️ Cloud & DevOps Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,jenkins,terraform,ansible,git,github,python,bash,maven" />
+</p>
+
+### 💻 Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,github,ubuntu,redhat,html,css" />
+</p>
+---
 
 ### 📊 GitHub Statistics
 
