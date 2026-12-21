@@ -59,8 +59,6 @@ I enjoy building AWS cloud solutions, automating infrastructure, and deploying s
 </p>
 ---
 
-### 📊 GitHub Statistics
-
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
