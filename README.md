@@ -25,8 +25,6 @@ I enjoy building AWS cloud solutions, automating infrastructure, and deploying s
 - Python | Bash Scripting
 - Linux | Ubuntu | Amazon Linux
 
----
-
 ### 🛠️ Featured Projects
 
 **1. AWS Resume Processing & Database Automation**
